@@ -1,0 +1,639 @@
+Begin Object Class=/Script/Engine.MaterialFunctionMaterialLayer Name="ML_Base" ExportPath="/Script/Engine.MaterialFunctionMaterialLayer'/Game/Meshes/Materials/ML_Base.ML_Base'"
+   Begin Object Class=/Script/UnrealEd.SceneThumbnailInfoWithPrimitive Name="SceneThumbnailInfoWithPrimitive_0" ExportPath="/Script/UnrealEd.SceneThumbnailInfoWithPrimitive'/Game/Meshes/Materials/ML_Base.ML_Base:SceneThumbnailInfoWithPrimitive_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionVertexColor Name="MaterialExpressionVertexColor_0" ExportPath="/Script/Engine.MaterialExpressionVertexColor'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionVertexColor_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionVectorParameter Name="MaterialExpressionVectorParameter_0" ExportPath="/Script/Engine.MaterialExpressionVectorParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionVectorParameter_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionTextureSampleParameter2D Name="MaterialExpressionTextureSampleParameter2D_4" ExportPath="/Script/Engine.MaterialExpressionTextureSampleParameter2D'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionTextureSampleParameter2D_4'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionTextureSampleParameter2D Name="MaterialExpressionTextureSampleParameter2D_3" ExportPath="/Script/Engine.MaterialExpressionTextureSampleParameter2D'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionTextureSampleParameter2D_3'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionTextureSampleParameter2D Name="MaterialExpressionTextureSampleParameter2D_2" ExportPath="/Script/Engine.MaterialExpressionTextureSampleParameter2D'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionTextureSampleParameter2D_2'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionTextureSampleParameter2D Name="MaterialExpressionTextureSampleParameter2D_1" ExportPath="/Script/Engine.MaterialExpressionTextureSampleParameter2D'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionTextureSampleParameter2D_1'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionTextureCoordinate Name="MaterialExpressionTextureCoordinate_0" ExportPath="/Script/Engine.MaterialExpressionTextureCoordinate'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionTextureCoordinate_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionStaticSwitchParameter Name="MaterialExpressionStaticSwitchParameter_2" ExportPath="/Script/Engine.MaterialExpressionStaticSwitchParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionStaticSwitchParameter_2'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionStaticSwitchParameter Name="MaterialExpressionStaticSwitchParameter_1" ExportPath="/Script/Engine.MaterialExpressionStaticSwitchParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionStaticSwitchParameter_1'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionStaticSwitchParameter Name="MaterialExpressionStaticSwitchParameter_0" ExportPath="/Script/Engine.MaterialExpressionStaticSwitchParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionStaticSwitchParameter_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionStaticComponentMaskParameter Name="MaterialExpressionStaticComponentMaskParameter_0" ExportPath="/Script/Engine.MaterialExpressionStaticComponentMaskParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionStaticComponentMaskParameter_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionSetMaterialAttributes Name="MaterialExpressionSetMaterialAttributes_0" ExportPath="/Script/Engine.MaterialExpressionSetMaterialAttributes'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionSetMaterialAttributes_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionScalarParameter Name="MaterialExpressionScalarParameter_9" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_9'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionScalarParameter Name="MaterialExpressionScalarParameter_8" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_8'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionScalarParameter Name="MaterialExpressionScalarParameter_7" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_7'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionScalarParameter Name="MaterialExpressionScalarParameter_6" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_6'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionScalarParameter Name="MaterialExpressionScalarParameter_5" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_5'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionScalarParameter Name="MaterialExpressionScalarParameter_4" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_4'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionScalarParameter Name="MaterialExpressionScalarParameter_3" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_3'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionScalarParameter Name="MaterialExpressionScalarParameter_2" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_2'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionScalarParameter Name="MaterialExpressionScalarParameter_1" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_1'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionScalarParameter Name="MaterialExpressionScalarParameter_0" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionReroute Name="MaterialExpressionReroute_0" ExportPath="/Script/Engine.MaterialExpressionReroute'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionReroute_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionNamedRerouteUsage Name="MaterialExpressionNamedRerouteUsage_3" ExportPath="/Script/Engine.MaterialExpressionNamedRerouteUsage'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionNamedRerouteUsage_3'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionNamedRerouteUsage Name="MaterialExpressionNamedRerouteUsage_2" ExportPath="/Script/Engine.MaterialExpressionNamedRerouteUsage'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionNamedRerouteUsage_2'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionNamedRerouteUsage Name="MaterialExpressionNamedRerouteUsage_1" ExportPath="/Script/Engine.MaterialExpressionNamedRerouteUsage'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionNamedRerouteUsage_1'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionNamedRerouteUsage Name="MaterialExpressionNamedRerouteUsage_0" ExportPath="/Script/Engine.MaterialExpressionNamedRerouteUsage'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionNamedRerouteUsage_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionNamedRerouteDeclaration Name="MaterialExpressionNamedRerouteDeclaration_0" ExportPath="/Script/Engine.MaterialExpressionNamedRerouteDeclaration'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionNamedRerouteDeclaration_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMultiply Name="MaterialExpressionMultiply_4" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMultiply_4'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMultiply Name="MaterialExpressionMultiply_3" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMultiply_3'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMultiply Name="MaterialExpressionMultiply_2" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMultiply_2'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMultiply Name="MaterialExpressionMultiply_1" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMultiply_1'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMultiply Name="MaterialExpressionMultiply_0" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMultiply_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMaterialLayerOutput Name="MaterialExpressionMaterialLayerOutput_0" ExportPath="/Script/Engine.MaterialExpressionMaterialLayerOutput'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialLayerOutput_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMaterialFunctionCall Name="MaterialExpressionMaterialFunctionCall_5" ExportPath="/Script/Engine.MaterialExpressionMaterialFunctionCall'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialFunctionCall_5'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMaterialFunctionCall Name="MaterialExpressionMaterialFunctionCall_4" ExportPath="/Script/Engine.MaterialExpressionMaterialFunctionCall'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialFunctionCall_4'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMaterialFunctionCall Name="MaterialExpressionMaterialFunctionCall_3" ExportPath="/Script/Engine.MaterialExpressionMaterialFunctionCall'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialFunctionCall_3'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMaterialFunctionCall Name="MaterialExpressionMaterialFunctionCall_2" ExportPath="/Script/Engine.MaterialExpressionMaterialFunctionCall'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialFunctionCall_2'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMaterialFunctionCall Name="MaterialExpressionMaterialFunctionCall_0" ExportPath="/Script/Engine.MaterialExpressionMaterialFunctionCall'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialFunctionCall_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionLinearInterpolate Name="MaterialExpressionLinearInterpolate_0" ExportPath="/Script/Engine.MaterialExpressionLinearInterpolate'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionLinearInterpolate_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionIf Name="MaterialExpressionIf_0" ExportPath="/Script/Engine.MaterialExpressionIf'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionIf_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionDesaturation Name="MaterialExpressionDesaturation_0" ExportPath="/Script/Engine.MaterialExpressionDesaturation'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionDesaturation_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionConstant Name="MaterialExpressionConstant_0" ExportPath="/Script/Engine.MaterialExpressionConstant'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionConstant_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionComponentMask Name="MaterialExpressionComponentMask_1" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComponentMask_1'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionComponentMask Name="MaterialExpressionComponentMask_0" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComponentMask_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionComment Name="MaterialExpressionComment_3" ExportPath="/Script/Engine.MaterialExpressionComment'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComment_3'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionComment Name="MaterialExpressionComment_2" ExportPath="/Script/Engine.MaterialExpressionComment'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComment_2'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionComment Name="MaterialExpressionComment_1" ExportPath="/Script/Engine.MaterialExpressionComment'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComment_1'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionComment Name="MaterialExpressionComment_0" ExportPath="/Script/Engine.MaterialExpressionComment'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComment_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionCollectionParameter Name="MaterialExpressionCollectionParameter_0" ExportPath="/Script/Engine.MaterialExpressionCollectionParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionCollectionParameter_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialFunctionEditorOnlyData Name="ML_BaseEditorOnlyData" ExportPath="/Script/Engine.MaterialFunctionEditorOnlyData'/Game/Meshes/Materials/ML_Base.ML_Base:ML_BaseEditorOnlyData'"
+   End Object
+   Begin Object Class=/Script/Engine.Material Name="Material_0" ExportPath="/Script/Engine.Material'/Game/Meshes/Materials/ML_Base.ML_Base:Material_0'"
+      Begin Object Class=/Script/Engine.MaterialEditorOnlyData Name="Material_0EditorOnlyData" ExportPath="/Script/Engine.MaterialEditorOnlyData'/Game/Meshes/Materials/ML_Base.ML_Base:Material_0.Material_0EditorOnlyData'"
+      End Object
+   End Object
+   Begin Object Name="SceneThumbnailInfoWithPrimitive_0" ExportPath="/Script/UnrealEd.SceneThumbnailInfoWithPrimitive'/Game/Meshes/Materials/ML_Base.ML_Base:SceneThumbnailInfoWithPrimitive_0'"
+   End Object
+   Begin Object Name="MaterialExpressionVertexColor_0" ExportPath="/Script/Engine.MaterialExpressionVertexColor'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionVertexColor_0'"
+      MaterialExpressionEditorX=-2752
+      MaterialExpressionEditorY=-112
+      MaterialExpressionGuid=6A35CDBC46435E16457A769A236FB384
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionVectorParameter_0" ExportPath="/Script/Engine.MaterialExpressionVectorParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionVectorParameter_0'"
+      DefaultValue=(R=0.000000,G=0.000000,B=0.000000,A=1.000000)
+      ParameterName="Color"
+      ExpressionGUID=D95201B941EC23AF712442943F33D7E1
+      Group="1 - Albedo"
+      MaterialExpressionEditorX=-2304
+      MaterialExpressionEditorY=144
+      MaterialExpressionGuid=166230DE4A4AF4AE09E3A5BB512BAF57
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+      bCollapsed=True
+   End Object
+   Begin Object Name="MaterialExpressionTextureSampleParameter2D_4" ExportPath="/Script/Engine.MaterialExpressionTextureSampleParameter2D'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionTextureSampleParameter2D_4'"
+      ParameterName="Roughness"
+      ExpressionGUID=6A3542B143DF84E6E68631969CC22B86
+      Group="3 - Roughness"
+      SortPriority=2
+      Coordinates=(Expression="/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_3'")
+      SamplerSource=SSM_Wrap_WorldGroupSettings
+      Texture="/Script/Engine.Texture2D'/Engine/ArtTools/RenderToTexture/Textures/127grey.127grey'"
+      SamplerType=SAMPLERTYPE_LinearColor
+      MaterialExpressionEditorX=-2336
+      MaterialExpressionEditorY=624
+      MaterialExpressionGuid=0623838544B587D43AB358A671531975
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionTextureSampleParameter2D_3" ExportPath="/Script/Engine.MaterialExpressionTextureSampleParameter2D'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionTextureSampleParameter2D_3'"
+      ParameterName="Detail Normal"
+      ExpressionGUID=928C82DA43995BD7537A58BF0CAD9860
+      Group="4 - Normal"
+      SortPriority=9
+      Coordinates=(Expression="/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_2'")
+      SamplerSource=SSM_Wrap_WorldGroupSettings
+      Texture="/Script/Engine.Texture2D'/Engine/EngineMaterials/BaseFlattenNormalMap.BaseFlattenNormalMap'"
+      SamplerType=SAMPLERTYPE_Normal
+      MaterialExpressionEditorX=-2816
+      MaterialExpressionEditorY=1152
+      MaterialExpressionGuid=0623838544B587D43AB358A671531975
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionTextureSampleParameter2D_2" ExportPath="/Script/Engine.MaterialExpressionTextureSampleParameter2D'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionTextureSampleParameter2D_2'"
+      ParameterName="Normal"
+      ExpressionGUID=E8CCBA624C2F06EDB9343F9C27D3E6ED
+      Group="4 - Normal"
+      SortPriority=6
+      Coordinates=(Expression="/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_2'")
+      SamplerSource=SSM_Wrap_WorldGroupSettings
+      Texture="/Script/Engine.Texture2D'/Engine/EngineMaterials/BaseFlattenNormalMap.BaseFlattenNormalMap'"
+      SamplerType=SAMPLERTYPE_Normal
+      MaterialExpressionEditorX=-2816
+      MaterialExpressionEditorY=928
+      MaterialExpressionGuid=0623838544B587D43AB358A671531975
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionTextureSampleParameter2D_1" ExportPath="/Script/Engine.MaterialExpressionTextureSampleParameter2D'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionTextureSampleParameter2D_1'"
+      ParameterName="Albedo"
+      ExpressionGUID=77754A1C4E6876CE7D578FAA3DEA9A2B
+      Group="1 - Albedo"
+      SortPriority=0
+      Coordinates=(Expression="/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_0'")
+      SamplerSource=SSM_Wrap_WorldGroupSettings
+      Texture="/Script/Engine.Texture2D'/Engine/ArtTools/RenderToTexture/Textures/127grey.127grey'"
+      SamplerType=SAMPLERTYPE_LinearColor
+      MaterialExpressionEditorX=-2272
+      MaterialExpressionEditorY=-352
+      MaterialExpressionGuid=0623838544B587D43AB358A671531975
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionTextureCoordinate_0" ExportPath="/Script/Engine.MaterialExpressionTextureCoordinate'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionTextureCoordinate_0'"
+      MaterialExpressionEditorX=-3552
+      MaterialExpressionEditorY=320
+      MaterialExpressionGuid=0ABE491C4ACBC979B917AEBD8BD3F61F
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionStaticSwitchParameter_2" ExportPath="/Script/Engine.MaterialExpressionStaticSwitchParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionStaticSwitchParameter_2'"
+      A=(Expression="/Script/Engine.MaterialExpressionIf'ML_Base:MaterialExpressionIf_0'")
+      B=(Expression="/Script/Engine.MaterialExpressionVectorParameter'ML_Base:MaterialExpressionVectorParameter_0'",Mask=1,MaskR=1,MaskG=1,MaskB=1)
+      DefaultValue=True
+      ParameterName="VertexBase"
+      ExpressionGUID=16AF52634144BB5D6AE35C85CC30810A
+      Group="1 - Albedo"
+      MaterialExpressionEditorX=-2080
+      MaterialExpressionGuid=236465A5494F0769CCF0B7B1E6AEBF11
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionStaticSwitchParameter_1" ExportPath="/Script/Engine.MaterialExpressionStaticSwitchParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionStaticSwitchParameter_1'"
+      A=(Expression="/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_2'")
+      B=(Expression="/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_1'")
+      DefaultValue=True
+      ParameterName="UseWorldProjection"
+      ExpressionGUID=B03E41E24953FD25992F49B8841EAD26
+      Group="5 - UV"
+      MaterialExpressionEditorX=-3168
+      MaterialExpressionEditorY=272
+      MaterialExpressionGuid=236465A5494F0769CCF0B7B1E6AEBF11
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionStaticSwitchParameter_0" ExportPath="/Script/Engine.MaterialExpressionStaticSwitchParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionStaticSwitchParameter_0'"
+      A=(Expression="/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_3'")
+      B=(Expression="/Script/Engine.MaterialExpressionReroute'ML_Base:MaterialExpressionReroute_0'")
+      DefaultValue=True
+      ParameterName="Use Detail Normal"
+      ExpressionGUID=12CC4EE248BEF400DF13DBA4A974EC5D
+      Group="4 - Normal"
+      SortPriority=8
+      MaterialExpressionEditorX=-2080
+      MaterialExpressionEditorY=1024
+      MaterialExpressionGuid=236465A5494F0769CCF0B7B1E6AEBF11
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionStaticComponentMaskParameter_0" ExportPath="/Script/Engine.MaterialExpressionStaticComponentMaskParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionStaticComponentMaskParameter_0'"
+      Input=(Expression="/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_4'",Mask=1,MaskR=1,MaskG=1,MaskB=1)
+      DefaultR=True
+      ParameterName="Roughness Channel"
+      ExpressionGUID=ACEB351A4AC07142FF6A97806E4DA38F
+      Group="3 - Roughness"
+      SortPriority=3
+      MaterialExpressionEditorX=-2096
+      MaterialExpressionEditorY=624
+      MaterialExpressionGuid=DD509AD14BB4AF2D624D5BB316DB9EE2
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+      bCollapsed=True
+   End Object
+   Begin Object Name="MaterialExpressionSetMaterialAttributes_0" ExportPath="/Script/Engine.MaterialExpressionSetMaterialAttributes'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionSetMaterialAttributes_0'"
+      Inputs(1)=(Expression="/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_0'",InputName="Base Color")
+      Inputs(2)=(Expression="/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_0'",InputName="Emissive Color")
+      Inputs(3)=(Expression="/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_6'",InputName="Metallic")
+      Inputs(4)=(Expression="/Script/Engine.MaterialExpressionLinearInterpolate'ML_Base:MaterialExpressionLinearInterpolate_0'",InputName="Roughness")
+      Inputs(5)=(Expression="/Script/Engine.MaterialExpressionStaticSwitchParameter'ML_Base:MaterialExpressionStaticSwitchParameter_0'",InputName="Normal")
+      Inputs(6)=(OutputIndex=1,InputName="Ambient Occlusion",Mask=1,MaskR=1)
+      AttributeSetTypes(0)=69B8D33616ED4D499AA497292F050F7A
+      AttributeSetTypes(1)=B769B54DD08D4440ABC21BA6CD27D0E2
+      AttributeSetTypes(2)=57C3A1617F064296B00B24A5A496F34C
+      AttributeSetTypes(3)=D1DD967C4CAD47D39E6346FB08ECF210
+      AttributeSetTypes(4)=0FA2821A200F4A4AB719B789C1259C64
+      AttributeSetTypes(5)=E8EBD0ADB1654CBEB079C3A8B39B9F15
+      MaterialExpressionEditorX=-912
+      MaterialExpressionEditorY=96
+      MaterialExpressionGuid=23E599C942C48E5E9ED5C4A18997ABA5
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionScalarParameter_9" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_9'"
+      ParameterName="Emissive"
+      ExpressionGUID=62C35E824F65DB4BAE16068195B0DC88
+      Group="1 - Albedo"
+      MaterialExpressionEditorX=-1904
+      MaterialExpressionEditorY=224
+      MaterialExpressionGuid=8AF41601496FCDFD822D2080E4B2F2C7
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionScalarParameter_8" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_8'"
+      DefaultValue=1.000000
+      ParameterName="Roughness UV Scale"
+      ExpressionGUID=898BEFE44251132E031E6AB20E8A99C6
+      Group="3 - Roughness"
+      MaterialExpressionEditorX=-2656
+      MaterialExpressionEditorY=688
+      MaterialExpressionGuid=A819B5CA4458D81FD212DFAB03F40D66
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionScalarParameter_7" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_7'"
+      DefaultValue=1.000000
+      SliderMax=1.000000
+      ParameterName="Roughness High"
+      ExpressionGUID=F2FD675A4738D1BF1AC9B2A2FC3EFF85
+      Group="3 - Roughness"
+      SortPriority=5
+      MaterialExpressionEditorX=-2288
+      MaterialExpressionEditorY=528
+      MaterialExpressionGuid=8D53AE6F4AE678FAF68DA2957C2AAE63
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionScalarParameter_6" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_6'"
+      SliderMax=1.000000
+      ParameterName="Metal"
+      ExpressionGUID=5BFB3B024D1F3B37FE36519A22BE639B
+      Group="2 - Metal"
+      SortPriority=7
+      MaterialExpressionEditorX=-2016
+      MaterialExpressionEditorY=400
+      MaterialExpressionGuid=C07769DC4067632FC366779CA6935545
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionScalarParameter_5" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_5'"
+      DefaultValue=1.000000
+      ParameterName="Detail Normal Scale"
+      ExpressionGUID=567D9E4C46E6D00BFEA2589239F077A4
+      Group="4 - Normal"
+      SortPriority=11
+      MaterialExpressionEditorX=-3136
+      MaterialExpressionEditorY=1216
+      MaterialExpressionGuid=A819B5CA4458D81FD212DFAB03F40D66
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionScalarParameter_4" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_4'"
+      ParameterName="Detail Normal Strength"
+      ExpressionGUID=8B3F44F948048AE6D7C6239B842730C4
+      Group="4 - Normal"
+      SortPriority=10
+      MaterialExpressionEditorX=-2592
+      MaterialExpressionEditorY=1264
+      MaterialExpressionGuid=16C8CA6246BB9549A0E664B021517527
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionScalarParameter_3" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_3'"
+      ParameterName="Normal Strength"
+      ExpressionGUID=ADCEC7254D3FB345BB746B8A3D6022EA
+      Group="4 - Normal"
+      SortPriority=7
+      MaterialExpressionEditorX=-2560
+      MaterialExpressionEditorY=1040
+      MaterialExpressionGuid=16C8CA6246BB9549A0E664B021517527
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionScalarParameter_2" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_2'"
+      DefaultValue=512.000000
+      ParameterName="World Space Scale"
+      ExpressionGUID=2C1F63514376B44DF972218BC768D7AB
+      Group="5 - UV"
+      MaterialExpressionEditorX=-3584
+      MaterialExpressionEditorY=224
+      MaterialExpressionGuid=164FED28462D635BAA14AF898032473C
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionScalarParameter_1" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_1'"
+      DefaultValue=1.000000
+      ParameterName="UV Scale"
+      ExpressionGUID=79FE96624F272B44D4FDE9B93D277D47
+      Group="5 - UV"
+      MaterialExpressionEditorX=-3552
+      MaterialExpressionEditorY=416
+      MaterialExpressionGuid=3C5D8BD146EAECA6330A26AA37993AD7
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionScalarParameter_0" ExportPath="/Script/Engine.MaterialExpressionScalarParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionScalarParameter_0'"
+      SliderMax=1.000000
+      ParameterName="Roughness Low"
+      ExpressionGUID=43C0F0424F18B25DE71FB1A570D98147
+      Group="3 - Roughness"
+      SortPriority=4
+      MaterialExpressionEditorX=-2288
+      MaterialExpressionEditorY=448
+      MaterialExpressionGuid=8D53AE6F4AE678FAF68DA2957C2AAE63
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionReroute_0" ExportPath="/Script/Engine.MaterialExpressionReroute'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionReroute_0'"
+      Input=(Expression="/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_4'")
+      MaterialExpressionEditorX=-2176
+      MaterialExpressionEditorY=976
+      MaterialExpressionGuid=A39EA488456422DAFF292BAED698F793
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionNamedRerouteUsage_3" ExportPath="/Script/Engine.MaterialExpressionNamedRerouteUsage'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionNamedRerouteUsage_3'"
+      Declaration="/Script/Engine.MaterialExpressionNamedRerouteDeclaration'ML_Base:MaterialExpressionNamedRerouteDeclaration_0'"
+      DeclarationGuid=C8958D5C410542C6EB1CEF8A28668E05
+      MaterialExpressionEditorX=-3040
+      MaterialExpressionEditorY=1152
+      MaterialExpressionGuid=F4CD2C29434CB7349D2437B2A50DD905
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionNamedRerouteUsage_2" ExportPath="/Script/Engine.MaterialExpressionNamedRerouteUsage'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionNamedRerouteUsage_2'"
+      Declaration="/Script/Engine.MaterialExpressionNamedRerouteDeclaration'ML_Base:MaterialExpressionNamedRerouteDeclaration_0'"
+      DeclarationGuid=C8958D5C410542C6EB1CEF8A28668E05
+      MaterialExpressionEditorX=-2928
+      MaterialExpressionEditorY=944
+      MaterialExpressionGuid=F4CD2C29434CB7349D2437B2A50DD905
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionNamedRerouteUsage_1" ExportPath="/Script/Engine.MaterialExpressionNamedRerouteUsage'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionNamedRerouteUsage_1'"
+      Declaration="/Script/Engine.MaterialExpressionNamedRerouteDeclaration'ML_Base:MaterialExpressionNamedRerouteDeclaration_0'"
+      DeclarationGuid=C8958D5C410542C6EB1CEF8A28668E05
+      MaterialExpressionEditorX=-2560
+      MaterialExpressionEditorY=624
+      MaterialExpressionGuid=F4CD2C29434CB7349D2437B2A50DD905
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionNamedRerouteUsage_0" ExportPath="/Script/Engine.MaterialExpressionNamedRerouteUsage'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionNamedRerouteUsage_0'"
+      Declaration="/Script/Engine.MaterialExpressionNamedRerouteDeclaration'ML_Base:MaterialExpressionNamedRerouteDeclaration_0'"
+      DeclarationGuid=C8958D5C410542C6EB1CEF8A28668E05
+      MaterialExpressionEditorX=-2464
+      MaterialExpressionEditorY=-336
+      MaterialExpressionGuid=F4CD2C29434CB7349D2437B2A50DD905
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionNamedRerouteDeclaration_0" ExportPath="/Script/Engine.MaterialExpressionNamedRerouteDeclaration'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionNamedRerouteDeclaration_0'"
+      Input=(Expression="/Script/Engine.MaterialExpressionStaticSwitchParameter'ML_Base:MaterialExpressionStaticSwitchParameter_1'")
+      Name="UV"
+      NodeColor=(R=1.000000,G=0.843750,B=0.000000,A=1.000000)
+      VariableGuid=C8958D5C410542C6EB1CEF8A28668E05
+      MaterialExpressionEditorX=-2944
+      MaterialExpressionEditorY=288
+      MaterialExpressionGuid=1515391D47134F8F9CC9DFBF9E288A73
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionMultiply_4" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMultiply_4'"
+      A=(Expression="/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_1'",Mask=1,MaskR=1,MaskG=1,MaskB=1)
+      B=(Expression="/Script/Engine.MaterialExpressionStaticSwitchParameter'ML_Base:MaterialExpressionStaticSwitchParameter_2'")
+      MaterialExpressionEditorX=-1888
+      MaterialExpressionEditorY=-96
+      MaterialExpressionGuid=8DB2D05A42DDF2F4EE09229E5E7ADC6D
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionMultiply_3" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMultiply_3'"
+      A=(Expression="/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_1'")
+      B=(Expression="/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_8'")
+      MaterialExpressionEditorX=-2464
+      MaterialExpressionEditorY=640
+      MaterialExpressionGuid=B1FE2E6B4571FFB5CCDD659B36F7E504
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionMultiply_2" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMultiply_2'"
+      A=(Expression="/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_3'")
+      B=(Expression="/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_5'")
+      MaterialExpressionEditorX=-2928
+      MaterialExpressionEditorY=1168
+      MaterialExpressionGuid=B1FE2E6B4571FFB5CCDD659B36F7E504
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionMultiply_1" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMultiply_1'"
+      A=(Expression="/Script/Engine.MaterialExpressionTextureCoordinate'ML_Base:MaterialExpressionTextureCoordinate_0'")
+      B=(Expression="/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_1'")
+      MaterialExpressionEditorX=-3344
+      MaterialExpressionEditorY=352
+      MaterialExpressionGuid=B1FE2E6B4571FFB5CCDD659B36F7E504
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionMultiply_0" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMultiply_0'"
+      A=(Expression="/Script/Engine.MaterialExpressionStaticSwitchParameter'ML_Base:MaterialExpressionStaticSwitchParameter_2'")
+      B=(Expression="/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_9'")
+      MaterialExpressionEditorX=-1664
+      MaterialExpressionEditorY=144
+      MaterialExpressionGuid=2FC3EB6A47746AFE8929F3B488442220
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionMaterialLayerOutput_0" ExportPath="/Script/Engine.MaterialExpressionMaterialLayerOutput'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialLayerOutput_0'"
+      A=(Expression="/Script/Engine.MaterialExpressionSetMaterialAttributes'ML_Base:MaterialExpressionSetMaterialAttributes_0'")
+      bLastPreviewed=True
+      Id=950DC1FA451ABB0996C8A1B734B4AC68
+      MaterialExpressionEditorX=-696
+      MaterialExpressionEditorY=68
+      MaterialExpressionGuid=3247F3DA424DD7CD4B9ADFA760A059C5
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+      bCollapsed=True
+   End Object
+   Begin Object Name="MaterialExpressionMaterialFunctionCall_5" ExportPath="/Script/Engine.MaterialExpressionMaterialFunctionCall'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialFunctionCall_5'"
+      MaterialFunction="/Script/Engine.MaterialFunction'/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal.FlattenNormal'"
+      FunctionInputs(0)=(ExpressionInputId=28AAF19044840619BEBDFC824A64C7A0,Input=(Expression="/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_3'",InputName="Normal",Mask=1,MaskR=1,MaskG=1,MaskB=1))
+      FunctionInputs(1)=(ExpressionInputId=03CE862F4BD8BFCC0550048115A40E71,Input=(Expression="/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_4'",InputName="Flatness"))
+      FunctionOutputs(0)=(ExpressionOutputId=CF2DF7CD446736F3FF50B0A17088C5A7,Output=(OutputName="Result"))
+      MaterialExpressionEditorX=-2560
+      MaterialExpressionEditorY=1168
+      MaterialExpressionGuid=CF84825A45C0F8878B91D0897BF36962
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+      Outputs(0)=(OutputName="Result")
+   End Object
+   Begin Object Name="MaterialExpressionMaterialFunctionCall_4" ExportPath="/Script/Engine.MaterialExpressionMaterialFunctionCall'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialFunctionCall_4'"
+      MaterialFunction="/Script/Engine.MaterialFunction'/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal.FlattenNormal'"
+      FunctionInputs(0)=(ExpressionInputId=28AAF19044840619BEBDFC824A64C7A0,Input=(Expression="/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_2'",InputName="Normal",Mask=1,MaskR=1,MaskG=1,MaskB=1))
+      FunctionInputs(1)=(ExpressionInputId=03CE862F4BD8BFCC0550048115A40E71,Input=(Expression="/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_3'",InputName="Flatness"))
+      FunctionOutputs(0)=(ExpressionOutputId=CF2DF7CD446736F3FF50B0A17088C5A7,Output=(OutputName="Result"))
+      MaterialExpressionEditorX=-2560
+      MaterialExpressionEditorY=944
+      MaterialExpressionGuid=CF84825A45C0F8878B91D0897BF36962
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+      Outputs(0)=(OutputName="Result")
+   End Object
+   Begin Object Name="MaterialExpressionMaterialFunctionCall_3" ExportPath="/Script/Engine.MaterialExpressionMaterialFunctionCall'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialFunctionCall_3'"
+      MaterialFunction="/Script/Engine.MaterialFunction'/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals.BlendAngleCorrectedNormals'"
+      FunctionInputs(0)=(ExpressionInputId=471965E548C55D27E606D3832C490AD3,Input=(Expression="/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_4'",InputName="BaseNormal"))
+      FunctionInputs(1)=(ExpressionInputId=7E2E487F49DE5A67E3A1EFA3FD83D041,Input=(Expression="/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_5'",InputName="AdditionalNormal"))
+      FunctionOutputs(0)=(ExpressionOutputId=E2F3EA0E41E2637BBAA2A4A0FEF38E6A,Output=(OutputName="Result"))
+      MaterialExpressionEditorX=-2336
+      MaterialExpressionEditorY=1040
+      MaterialExpressionGuid=CA1637FF40D5FB99C2F6E59327B16CCF
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+      Outputs(0)=(OutputName="Result")
+   End Object
+   Begin Object Name="MaterialExpressionMaterialFunctionCall_2" ExportPath="/Script/Engine.MaterialExpressionMaterialFunctionCall'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialFunctionCall_2'"
+      MaterialFunction="/Script/Engine.MaterialFunction'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV'"
+      FunctionInputs(0)=(ExpressionInputId=0002BD5D47337C0F322D72900A7BA15B,Input=(Expression="/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_2'",InputName="Scale"))
+      FunctionOutputs(0)=(ExpressionOutputId=1DF96CF044139C8161437EB33AAB30EB,Output=(OutputName="Result"))
+      MaterialExpressionEditorX=-3360
+      MaterialExpressionEditorY=240
+      MaterialExpressionGuid=17CF44064F2E7A7B70C9BE8D1534E3D2
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+      Outputs(0)=(OutputName="Result")
+   End Object
+   Begin Object Name="MaterialExpressionMaterialFunctionCall_0" ExportPath="/Script/Engine.MaterialExpressionMaterialFunctionCall'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionMaterialFunctionCall_0'"
+      MaterialFunction="/Script/Engine.MaterialFunction'/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay.Blend_Overlay'"
+      FunctionInputs(0)=(ExpressionInputId=88817477432D9FAD10A549A321ACA1A3,Input=(Expression="/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_4'",InputName="Base"))
+      FunctionInputs(1)=(ExpressionInputId=199F573E4F017F639BE3529FE8C8D580,Input=(Expression="/Script/Engine.MaterialExpressionStaticSwitchParameter'ML_Base:MaterialExpressionStaticSwitchParameter_2'",InputName="Blend"))
+      FunctionOutputs(0)=(ExpressionOutputId=C17FADFB4135A52E64E751901D7BE521,Output=(OutputName="Result"))
+      MaterialExpressionEditorX=-1728
+      MaterialExpressionEditorY=-96
+      MaterialExpressionGuid=B3DB40424A4BDBDD4109C3B2E6099BB5
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+      Outputs(0)=(OutputName="Result")
+   End Object
+   Begin Object Name="MaterialExpressionLinearInterpolate_0" ExportPath="/Script/Engine.MaterialExpressionLinearInterpolate'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionLinearInterpolate_0'"
+      A=(Expression="/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_0'")
+      B=(Expression="/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_7'")
+      Alpha=(Expression="/Script/Engine.MaterialExpressionStaticComponentMaskParameter'ML_Base:MaterialExpressionStaticComponentMaskParameter_0'")
+      MaterialExpressionEditorX=-2016
+      MaterialExpressionEditorY=496
+      MaterialExpressionGuid=905F8EF24149072D16DABEAD2F04F586
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionIf_0" ExportPath="/Script/Engine.MaterialExpressionIf'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionIf_0'"
+      A=(Expression="/Script/Engine.MaterialExpressionComponentMask'ML_Base:MaterialExpressionComponentMask_0'")
+      B=(Expression="/Script/Engine.MaterialExpressionConstant'ML_Base:MaterialExpressionConstant_0'")
+      AGreaterThanB=(Expression="/Script/Engine.MaterialExpressionVertexColor'ML_Base:MaterialExpressionVertexColor_0'",Mask=1,MaskR=1,MaskG=1,MaskB=1)
+      AEqualsB=(Expression="/Script/Engine.MaterialExpressionComponentMask'ML_Base:MaterialExpressionComponentMask_1'")
+      ALessThanB=(Expression="/Script/Engine.MaterialExpressionComponentMask'ML_Base:MaterialExpressionComponentMask_1'")
+      MaterialExpressionEditorX=-2256
+      MaterialExpressionEditorY=-112
+      MaterialExpressionGuid=75583FBC428FF378A88CDAA5E0312041
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionDesaturation_0" ExportPath="/Script/Engine.MaterialExpressionDesaturation'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionDesaturation_0'"
+      Input=(Expression="/Script/Engine.MaterialExpressionVertexColor'ML_Base:MaterialExpressionVertexColor_0'",Mask=1,MaskR=1,MaskG=1,MaskB=1)
+      LuminanceFactors=(R=1.000000,G=1.000000,B=1.000000,A=0.000000)
+      MaterialExpressionEditorX=-2592
+      MaterialExpressionEditorY=-192
+      MaterialExpressionGuid=E09E1E6F4049B3B88E6628B81277C25F
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionConstant_0" ExportPath="/Script/Engine.MaterialExpressionConstant'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionConstant_0'"
+      R=0.001000
+      MaterialExpressionEditorX=-2544
+      MaterialExpressionGuid=A83BCB9A4789A12DAF9B7FB82EFEC6E5
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionComponentMask_1" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComponentMask_1'"
+      Input=(Expression="/Script/Engine.MaterialExpressionCollectionParameter'ML_Base:MaterialExpressionCollectionParameter_0'")
+      R=True
+      G=True
+      B=True
+      MaterialExpressionEditorX=-2560
+      MaterialExpressionEditorY=192
+      MaterialExpressionGuid=286F85194746E4311DDCA799750E305F
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionComponentMask_0" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComponentMask_0'"
+      Input=(Expression="/Script/Engine.MaterialExpressionDesaturation'ML_Base:MaterialExpressionDesaturation_0'")
+      R=True
+      MaterialExpressionEditorX=-2416
+      MaterialExpressionEditorY=-128
+      MaterialExpressionGuid=C85B655945FAF3D26B7FC8A394D12F7E
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionComment_3" ExportPath="/Script/Engine.MaterialExpressionComment'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComment_3'"
+      SizeX=805
+      SizeY=335
+      Text="UV"
+      MaterialExpressionEditorX=-3632
+      MaterialExpressionEditorY=176
+      MaterialExpressionGuid=41EA4FB746288C15969CD382293C29E3
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionComment_2" ExportPath="/Script/Engine.MaterialExpressionComment'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComment_2'"
+      SizeX=944
+      SizeY=496
+      Text="Metal Roughness"
+      MaterialExpressionEditorX=-2800
+      MaterialExpressionEditorY=352
+      MaterialExpressionGuid=6CCFA11B48ADDAAF1905B9B659FBD09E
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionComment_1" ExportPath="/Script/Engine.MaterialExpressionComment'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComment_1'"
+      SizeX=1280
+      SizeY=816
+      Text="Albedo and emmisive. Can use Vertex colour or flat colour on switch"
+      MaterialExpressionEditorX=-2800
+      MaterialExpressionEditorY=-496
+      MaterialExpressionGuid=2B21BC18442A2BE1E7036FB5923D5A28
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionComment_0" ExportPath="/Script/Engine.MaterialExpressionComment'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionComment_0'"
+      SizeX=1296
+      SizeY=528
+      Text="Normal AO"
+      MaterialExpressionEditorX=-3152
+      MaterialExpressionEditorY=880
+      MaterialExpressionGuid=481778344003701C516189997A84DC8E
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+   End Object
+   Begin Object Name="MaterialExpressionCollectionParameter_0" ExportPath="/Script/Engine.MaterialExpressionCollectionParameter'/Game/Meshes/Materials/ML_Base.ML_Base:MaterialExpressionCollectionParameter_0'"
+      Collection="/Script/Engine.MaterialParameterCollection'/Game/Meshes/Materials/MPC_DataSet.MPC_DataSet'"
+      ParameterName="Feature Colour"
+      ParameterId=F32225CD4E0BAA508E1F9FAF99147B90
+      MaterialExpressionEditorX=-2752
+      MaterialExpressionEditorY=161
+      MaterialExpressionGuid=73D799034974DB8E99444FACAA97F821
+      Function="/Script/Engine.MaterialFunctionMaterialLayer'ML_Base'"
+      bCollapsed=True
+   End Object
+   Begin Object Name="ML_BaseEditorOnlyData" ExportPath="/Script/Engine.MaterialFunctionEditorOnlyData'/Game/Meshes/Materials/ML_Base.ML_Base:ML_BaseEditorOnlyData'"
+      ExpressionCollection=(Expressions=("/Script/Engine.MaterialExpressionMaterialLayerOutput'ML_Base:MaterialExpressionMaterialLayerOutput_0'","/Script/Engine.MaterialExpressionSetMaterialAttributes'ML_Base:MaterialExpressionSetMaterialAttributes_0'","/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_0'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_6'","/Script/Engine.MaterialExpressionLinearInterpolate'ML_Base:MaterialExpressionLinearInterpolate_0'","/Script/Engine.MaterialExpressionStaticSwitchParameter'ML_Base:MaterialExpressionStaticSwitchParameter_0'","/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_0'","/Script/Engine.MaterialExpressionStaticComponentMaskParameter'ML_Base:MaterialExpressionStaticComponentMaskParameter_0'","/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_2'","/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_1'","/Script/Engine.MaterialExpressionStaticSwitchParameter'ML_Base:MaterialExpressionStaticSwitchParameter_1'","/Script/Engine.MaterialExpressionTextureCoordinate'ML_Base:MaterialExpressionTextureCoordinate_0'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_1'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_2'","/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_2'","/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_3'","/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_3'","/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_4'","/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_5'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_3'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_4'","/Script/Engine.MaterialExpressionReroute'ML_Base:MaterialExpressionReroute_0'","/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_4'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_5'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_0'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_7'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_8'","/Script/Engine.MaterialExpressionNamedRerouteDeclaration'ML_Base:MaterialExpressionNamedRerouteDeclaration_0'","/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_0'","/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_1'","/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_2'","/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_3'","/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_1'","/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_2'","/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_3'","/Script/Engine.MaterialExpressionCollectionParameter'ML_Base:MaterialExpressionCollectionParameter_0'","/Script/Engine.MaterialExpressionVertexColor'ML_Base:MaterialExpressionVertexColor_0'","/Script/Engine.MaterialExpressionIf'ML_Base:MaterialExpressionIf_0'","/Script/Engine.MaterialExpressionDesaturation'ML_Base:MaterialExpressionDesaturation_0'","/Script/Engine.MaterialExpressionConstant'ML_Base:MaterialExpressionConstant_0'","/Script/Engine.MaterialExpressionComponentMask'ML_Base:MaterialExpressionComponentMask_0'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_9'","/Script/Engine.MaterialExpressionComponentMask'ML_Base:MaterialExpressionComponentMask_1'","/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_4'","/Script/Engine.MaterialExpressionVectorParameter'ML_Base:MaterialExpressionVectorParameter_0'","/Script/Engine.MaterialExpressionStaticSwitchParameter'ML_Base:MaterialExpressionStaticSwitchParameter_2'"),EditorComments=("/Script/Engine.MaterialExpressionComment'ML_Base:MaterialExpressionComment_0'","/Script/Engine.MaterialExpressionComment'ML_Base:MaterialExpressionComment_1'","/Script/Engine.MaterialExpressionComment'ML_Base:MaterialExpressionComment_2'","/Script/Engine.MaterialExpressionComment'ML_Base:MaterialExpressionComment_3'"))
+   End Object
+   Begin Object Name="Material_0" ExportPath="/Script/Engine.Material'/Game/Meshes/Materials/ML_Base.ML_Base:Material_0'"
+      Begin Object Name="Material_0EditorOnlyData" ExportPath="/Script/Engine.MaterialEditorOnlyData'/Game/Meshes/Materials/ML_Base.ML_Base:Material_0.Material_0EditorOnlyData'"
+         MaterialAttributes=(Expression="/Script/Engine.MaterialExpressionMaterialLayerOutput'ML_Base:MaterialExpressionMaterialLayerOutput_0'")
+         ExpressionCollection=(Expressions=("/Script/Engine.MaterialExpressionMaterialLayerOutput'ML_Base:MaterialExpressionMaterialLayerOutput_0'","/Script/Engine.MaterialExpressionSetMaterialAttributes'ML_Base:MaterialExpressionSetMaterialAttributes_0'","/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_0'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_6'","/Script/Engine.MaterialExpressionLinearInterpolate'ML_Base:MaterialExpressionLinearInterpolate_0'","/Script/Engine.MaterialExpressionStaticSwitchParameter'ML_Base:MaterialExpressionStaticSwitchParameter_0'","/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_0'","/Script/Engine.MaterialExpressionStaticComponentMaskParameter'ML_Base:MaterialExpressionStaticComponentMaskParameter_0'","/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_2'","/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_1'","/Script/Engine.MaterialExpressionStaticSwitchParameter'ML_Base:MaterialExpressionStaticSwitchParameter_1'","/Script/Engine.MaterialExpressionTextureCoordinate'ML_Base:MaterialExpressionTextureCoordinate_0'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_1'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_2'","/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_2'","/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_3'","/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_3'","/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_4'","/Script/Engine.MaterialExpressionMaterialFunctionCall'ML_Base:MaterialExpressionMaterialFunctionCall_5'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_3'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_4'","/Script/Engine.MaterialExpressionReroute'ML_Base:MaterialExpressionReroute_0'","/Script/Engine.MaterialExpressionTextureSampleParameter2D'ML_Base:MaterialExpressionTextureSampleParameter2D_4'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_5'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_0'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_7'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_8'","/Script/Engine.MaterialExpressionNamedRerouteDeclaration'ML_Base:MaterialExpressionNamedRerouteDeclaration_0'","/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_0'","/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_1'","/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_2'","/Script/Engine.MaterialExpressionNamedRerouteUsage'ML_Base:MaterialExpressionNamedRerouteUsage_3'","/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_1'","/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_2'","/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_3'","/Script/Engine.MaterialExpressionCollectionParameter'ML_Base:MaterialExpressionCollectionParameter_0'","/Script/Engine.MaterialExpressionVertexColor'ML_Base:MaterialExpressionVertexColor_0'","/Script/Engine.MaterialExpressionIf'ML_Base:MaterialExpressionIf_0'","/Script/Engine.MaterialExpressionDesaturation'ML_Base:MaterialExpressionDesaturation_0'","/Script/Engine.MaterialExpressionConstant'ML_Base:MaterialExpressionConstant_0'","/Script/Engine.MaterialExpressionComponentMask'ML_Base:MaterialExpressionComponentMask_0'","/Script/Engine.MaterialExpressionScalarParameter'ML_Base:MaterialExpressionScalarParameter_9'","/Script/Engine.MaterialExpressionComponentMask'ML_Base:MaterialExpressionComponentMask_1'","/Script/Engine.MaterialExpressionMultiply'ML_Base:MaterialExpressionMultiply_4'","/Script/Engine.MaterialExpressionVectorParameter'ML_Base:MaterialExpressionVectorParameter_0'","/Script/Engine.MaterialExpressionStaticSwitchParameter'ML_Base:MaterialExpressionStaticSwitchParameter_2'"),EditorComments=("/Script/Engine.MaterialExpressionComment'ML_Base:MaterialExpressionComment_0'","/Script/Engine.MaterialExpressionComment'ML_Base:MaterialExpressionComment_1'","/Script/Engine.MaterialExpressionComment'ML_Base:MaterialExpressionComment_2'","/Script/Engine.MaterialExpressionComment'ML_Base:MaterialExpressionComment_3'"))
+      End Object
+      bUseMaterialAttributes=True
+      StateId=9A407C4646AEF4305AD267A272258C5E
+      ReferencedTextureGuids(0)=5DF21B9841B57B5194DDA6AF2F0F88CF
+      ReferencedTextureGuids(1)=1F5F44014703B5446988DCA77276BBC6
+      EditorOnlyData="/Script/Engine.MaterialEditorOnlyData'Material_0EditorOnlyData'"
+      ThumbnailInfo="/Script/UnrealEd.SceneThumbnailInfoWithPrimitive'ML_Base:SceneThumbnailInfoWithPrimitive_0'"
+      LightingGuid=A07AF9B046944F5096CA1FA2D60EA332
+   End Object
+   DependentFunctionExpressionCandidates(0)="/Script/Engine.MaterialExpressionMaterialFunctionCall'MaterialExpressionMaterialFunctionCall_0'"
+   DependentFunctionExpressionCandidates(1)="/Script/Engine.MaterialExpressionMaterialFunctionCall'MaterialExpressionMaterialFunctionCall_2'"
+   DependentFunctionExpressionCandidates(2)="/Script/Engine.MaterialExpressionMaterialFunctionCall'MaterialExpressionMaterialFunctionCall_3'"
+   DependentFunctionExpressionCandidates(3)="/Script/Engine.MaterialExpressionMaterialFunctionCall'MaterialExpressionMaterialFunctionCall_4'"
+   DependentFunctionExpressionCandidates(4)="/Script/Engine.MaterialExpressionMaterialFunctionCall'MaterialExpressionMaterialFunctionCall_5'"
+   EditorOnlyData="/Script/Engine.MaterialFunctionEditorOnlyData'ML_BaseEditorOnlyData'"
+   StateId=09D5AC0F4898732EC3F5BEA98186EF74
+   MaterialFunctionUsage=MaterialLayer
+   CombinedOutputTypes=2048
+   ThumbnailInfo="/Script/UnrealEd.SceneThumbnailInfoWithPrimitive'SceneThumbnailInfoWithPrimitive_0'"
+End Object

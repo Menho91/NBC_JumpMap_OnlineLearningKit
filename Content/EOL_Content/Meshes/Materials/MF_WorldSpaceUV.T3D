@@ -1,0 +1,224 @@
+Begin Object Class=/Script/Engine.MaterialFunction Name="MF_WorldSpaceUV" ExportPath="/Script/Engine.MaterialFunction'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV'"
+   Begin Object Class=/Script/UnrealEd.SceneThumbnailInfoWithPrimitive Name="SceneThumbnailInfoWithPrimitive_0" ExportPath="/Script/UnrealEd.SceneThumbnailInfoWithPrimitive'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:SceneThumbnailInfoWithPrimitive_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionWorldPosition Name="MaterialExpressionWorldPosition_1" ExportPath="/Script/Engine.MaterialExpressionWorldPosition'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionWorldPosition_1'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionVertexNormalWS Name="MaterialExpressionVertexNormalWS_0" ExportPath="/Script/Engine.MaterialExpressionVertexNormalWS'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionVertexNormalWS_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionSaturate Name="MaterialExpressionSaturate_0" ExportPath="/Script/Engine.MaterialExpressionSaturate'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionSaturate_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionPower Name="MaterialExpressionPower_0" ExportPath="/Script/Engine.MaterialExpressionPower'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionPower_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionMultiply Name="MaterialExpressionMultiply_0" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionMultiply_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionLinearInterpolate Name="MaterialExpressionLinearInterpolate_1" ExportPath="/Script/Engine.MaterialExpressionLinearInterpolate'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionLinearInterpolate_1'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionLinearInterpolate Name="MaterialExpressionLinearInterpolate_0" ExportPath="/Script/Engine.MaterialExpressionLinearInterpolate'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionLinearInterpolate_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionFunctionOutput Name="MaterialExpressionFunctionOutput_0" ExportPath="/Script/Engine.MaterialExpressionFunctionOutput'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionFunctionOutput_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionFunctionInput Name="MaterialExpressionFunctionInput_0" ExportPath="/Script/Engine.MaterialExpressionFunctionInput'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionFunctionInput_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionDivide Name="MaterialExpressionDivide_1" ExportPath="/Script/Engine.MaterialExpressionDivide'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionDivide_1'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionConstant Name="MaterialExpressionConstant_3" ExportPath="/Script/Engine.MaterialExpressionConstant'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionConstant_3'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionConstant Name="MaterialExpressionConstant_2" ExportPath="/Script/Engine.MaterialExpressionConstant'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionConstant_2'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionConstant Name="MaterialExpressionConstant_0" ExportPath="/Script/Engine.MaterialExpressionConstant'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionConstant_0'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionComponentMask Name="MaterialExpressionComponentMask_7" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionComponentMask_7'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionComponentMask Name="MaterialExpressionComponentMask_5" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionComponentMask_5'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionComponentMask Name="MaterialExpressionComponentMask_4" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionComponentMask_4'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionComponentMask Name="MaterialExpressionComponentMask_2" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionComponentMask_2'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionComponentMask Name="MaterialExpressionComponentMask_1" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionComponentMask_1'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialExpressionAbs Name="MaterialExpressionAbs_3" ExportPath="/Script/Engine.MaterialExpressionAbs'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionAbs_3'"
+   End Object
+   Begin Object Class=/Script/Engine.MaterialFunctionEditorOnlyData Name="MF_WorldSpaceUVEditorOnlyData" ExportPath="/Script/Engine.MaterialFunctionEditorOnlyData'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MF_WorldSpaceUVEditorOnlyData'"
+   End Object
+   Begin Object Class=/Script/Engine.Material Name="Material_0" ExportPath="/Script/Engine.Material'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:Material_0'"
+      Begin Object Class=/Script/Engine.MaterialEditorOnlyData Name="Material_0EditorOnlyData" ExportPath="/Script/Engine.MaterialEditorOnlyData'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:Material_0.Material_0EditorOnlyData'"
+      End Object
+   End Object
+   Begin Object Name="SceneThumbnailInfoWithPrimitive_0" ExportPath="/Script/UnrealEd.SceneThumbnailInfoWithPrimitive'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:SceneThumbnailInfoWithPrimitive_0'"
+   End Object
+   Begin Object Name="MaterialExpressionWorldPosition_1" ExportPath="/Script/Engine.MaterialExpressionWorldPosition'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionWorldPosition_1'"
+      MaterialExpressionEditorX=-1104
+      MaterialExpressionEditorY=160
+      MaterialExpressionGuid=959A150A46548F6CF4D37CAA100F5DD7
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionVertexNormalWS_0" ExportPath="/Script/Engine.MaterialExpressionVertexNormalWS'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionVertexNormalWS_0'"
+      MaterialExpressionEditorX=-1264
+      MaterialExpressionEditorY=528
+      MaterialExpressionGuid=96ACFB6A44E6020AA6AFDEBF8FA4FEC7
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionSaturate_0" ExportPath="/Script/Engine.MaterialExpressionSaturate'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionSaturate_0'"
+      Input=(Expression="/Script/Engine.MaterialExpressionPower'MF_WorldSpaceUV:MaterialExpressionPower_0'")
+      MaterialExpressionEditorX=-592
+      MaterialExpressionEditorY=544
+      MaterialExpressionGuid=2B35EBC34BD1808DFD7FC2AE73035301
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionPower_0" ExportPath="/Script/Engine.MaterialExpressionPower'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionPower_0'"
+      Base=(Expression="/Script/Engine.MaterialExpressionMultiply'MF_WorldSpaceUV:MaterialExpressionMultiply_0'")
+      Exponent=(Expression="/Script/Engine.MaterialExpressionConstant'MF_WorldSpaceUV:MaterialExpressionConstant_2'")
+      MaterialExpressionEditorX=-816
+      MaterialExpressionEditorY=544
+      MaterialExpressionGuid=B356A0144FC428947720B7A10571700D
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionMultiply_0" ExportPath="/Script/Engine.MaterialExpressionMultiply'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionMultiply_0'"
+      A=(Expression="/Script/Engine.MaterialExpressionAbs'MF_WorldSpaceUV:MaterialExpressionAbs_3'")
+      B=(Expression="/Script/Engine.MaterialExpressionConstant'MF_WorldSpaceUV:MaterialExpressionConstant_3'")
+      MaterialExpressionEditorX=-976
+      MaterialExpressionEditorY=544
+      MaterialExpressionGuid=43BC211C419B0D79669ADEA11CC31CE9
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionLinearInterpolate_1" ExportPath="/Script/Engine.MaterialExpressionLinearInterpolate'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionLinearInterpolate_1'"
+      A=(Expression="/Script/Engine.MaterialExpressionLinearInterpolate'MF_WorldSpaceUV:MaterialExpressionLinearInterpolate_0'")
+      B=(Expression="/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_1'")
+      Alpha=(Expression="/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_7'")
+      ConstB=0.000000
+      MaterialExpressionEditorX=-144
+      MaterialExpressionEditorY=320
+      MaterialExpressionGuid=7A2F3F864392FB5CEEC494889EEE7DD9
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionLinearInterpolate_0" ExportPath="/Script/Engine.MaterialExpressionLinearInterpolate'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionLinearInterpolate_0'"
+      A=(Expression="/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_4'")
+      B=(Expression="/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_2'")
+      Alpha=(Expression="/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_5'")
+      MaterialExpressionEditorX=-352
+      MaterialExpressionEditorY=128
+      MaterialExpressionGuid=47032E8141979C17378199A4B9F76D4E
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+      Desc="Float3"
+   End Object
+   Begin Object Name="MaterialExpressionFunctionOutput_0" ExportPath="/Script/Engine.MaterialExpressionFunctionOutput'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionFunctionOutput_0'"
+      A=(Expression="/Script/Engine.MaterialExpressionLinearInterpolate'MF_WorldSpaceUV:MaterialExpressionLinearInterpolate_1'")
+      bLastPreviewed=True
+      Id=1DF96CF044139C8161437EB33AAB30EB
+      MaterialExpressionEditorY=291
+      MaterialExpressionGuid=7BD3F54C4F71993AAD9FC99CCBABEE50
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionFunctionInput_0" ExportPath="/Script/Engine.MaterialExpressionFunctionInput'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionFunctionInput_0'"
+      Preview=(Expression="/Script/Engine.MaterialExpressionConstant'MF_WorldSpaceUV:MaterialExpressionConstant_0'")
+      InputName="Scale"
+      Id=0002BD5D47337C0F322D72900A7BA15B
+      InputType=FunctionInput_Scalar
+      MaterialExpressionEditorX=-1088
+      MaterialExpressionEditorY=240
+      MaterialExpressionGuid=F0530E0743CB064AF74888AFDFBA28FD
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionDivide_1" ExportPath="/Script/Engine.MaterialExpressionDivide'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionDivide_1'"
+      A=(Expression="/Script/Engine.MaterialExpressionWorldPosition'MF_WorldSpaceUV:MaterialExpressionWorldPosition_1'")
+      B=(Expression="/Script/Engine.MaterialExpressionFunctionInput'MF_WorldSpaceUV:MaterialExpressionFunctionInput_0'")
+      MaterialExpressionEditorX=-880
+      MaterialExpressionEditorY=192
+      MaterialExpressionGuid=A61B1BF2410BADF69F96D0BFC02C43A2
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionConstant_3" ExportPath="/Script/Engine.MaterialExpressionConstant'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionConstant_3'"
+      R=2.000000
+      MaterialExpressionEditorX=-976
+      MaterialExpressionEditorY=640
+      MaterialExpressionGuid=CAA9C5274B5CE4EA6978A3AEE4852A9A
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionConstant_2" ExportPath="/Script/Engine.MaterialExpressionConstant'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionConstant_2'"
+      R=3.000000
+      MaterialExpressionEditorX=-800
+      MaterialExpressionEditorY=640
+      MaterialExpressionGuid=4B688ABF43CED016FE9D549B3BB951E6
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionConstant_0" ExportPath="/Script/Engine.MaterialExpressionConstant'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionConstant_0'"
+      R=256.000000
+      MaterialExpressionEditorX=-1168
+      MaterialExpressionEditorY=240
+      MaterialExpressionGuid=E57A05CB403232DCD83351B59387A6CA
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionComponentMask_7" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionComponentMask_7'"
+      Input=(Expression="/Script/Engine.MaterialExpressionSaturate'MF_WorldSpaceUV:MaterialExpressionSaturate_0'")
+      B=True
+      MaterialExpressionEditorX=-448
+      MaterialExpressionEditorY=608
+      MaterialExpressionGuid=CEF51018403A0D7E7599DFAEA0BD3A0F
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionComponentMask_5" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionComponentMask_5'"
+      Input=(Expression="/Script/Engine.MaterialExpressionSaturate'MF_WorldSpaceUV:MaterialExpressionSaturate_0'")
+      R=True
+      MaterialExpressionEditorX=-448
+      MaterialExpressionEditorY=464
+      MaterialExpressionGuid=EFEC3D564873D7EC7793B1B495D88873
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionComponentMask_4" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionComponentMask_4'"
+      Input=(Expression="/Script/Engine.MaterialExpressionDivide'MF_WorldSpaceUV:MaterialExpressionDivide_1'")
+      R=True
+      B=True
+      MaterialExpressionEditorX=-624
+      MaterialExpressionEditorY=80
+      MaterialExpressionGuid=5BDA720D4D62A1909A535E9561E8A9B6
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionComponentMask_2" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionComponentMask_2'"
+      Input=(Expression="/Script/Engine.MaterialExpressionDivide'MF_WorldSpaceUV:MaterialExpressionDivide_1'")
+      G=True
+      B=True
+      MaterialExpressionEditorX=-624
+      MaterialExpressionEditorY=192
+      MaterialExpressionGuid=92A324BE403536A5C563B49D494CCD25
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionComponentMask_1" ExportPath="/Script/Engine.MaterialExpressionComponentMask'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionComponentMask_1'"
+      Input=(Expression="/Script/Engine.MaterialExpressionDivide'MF_WorldSpaceUV:MaterialExpressionDivide_1'")
+      R=True
+      G=True
+      MaterialExpressionEditorX=-624
+      MaterialExpressionEditorY=352
+      MaterialExpressionGuid=E73C91F344D781EDF6219FAFFFD320A9
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MaterialExpressionAbs_3" ExportPath="/Script/Engine.MaterialExpressionAbs'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MaterialExpressionAbs_3'"
+      Input=(Expression="/Script/Engine.MaterialExpressionVertexNormalWS'MF_WorldSpaceUV:MaterialExpressionVertexNormalWS_0'")
+      MaterialExpressionEditorX=-1088
+      MaterialExpressionEditorY=544
+      MaterialExpressionGuid=705889AA44BCFF8DC66624B50B98A65E
+      Function="/Script/Engine.MaterialFunction'MF_WorldSpaceUV'"
+   End Object
+   Begin Object Name="MF_WorldSpaceUVEditorOnlyData" ExportPath="/Script/Engine.MaterialFunctionEditorOnlyData'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:MF_WorldSpaceUVEditorOnlyData'"
+      ExpressionCollection=(Expressions=("/Script/Engine.MaterialExpressionFunctionOutput'MF_WorldSpaceUV:MaterialExpressionFunctionOutput_0'","/Script/Engine.MaterialExpressionWorldPosition'MF_WorldSpaceUV:MaterialExpressionWorldPosition_1'","/Script/Engine.MaterialExpressionDivide'MF_WorldSpaceUV:MaterialExpressionDivide_1'","/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_1'","/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_4'","/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_2'","/Script/Engine.MaterialExpressionLinearInterpolate'MF_WorldSpaceUV:MaterialExpressionLinearInterpolate_0'","/Script/Engine.MaterialExpressionLinearInterpolate'MF_WorldSpaceUV:MaterialExpressionLinearInterpolate_1'","/Script/Engine.MaterialExpressionVertexNormalWS'MF_WorldSpaceUV:MaterialExpressionVertexNormalWS_0'","/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_5'","/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_7'","/Script/Engine.MaterialExpressionAbs'MF_WorldSpaceUV:MaterialExpressionAbs_3'","/Script/Engine.MaterialExpressionFunctionInput'MF_WorldSpaceUV:MaterialExpressionFunctionInput_0'","/Script/Engine.MaterialExpressionConstant'MF_WorldSpaceUV:MaterialExpressionConstant_0'","/Script/Engine.MaterialExpressionPower'MF_WorldSpaceUV:MaterialExpressionPower_0'","/Script/Engine.MaterialExpressionConstant'MF_WorldSpaceUV:MaterialExpressionConstant_2'","/Script/Engine.MaterialExpressionSaturate'MF_WorldSpaceUV:MaterialExpressionSaturate_0'","/Script/Engine.MaterialExpressionMultiply'MF_WorldSpaceUV:MaterialExpressionMultiply_0'","/Script/Engine.MaterialExpressionConstant'MF_WorldSpaceUV:MaterialExpressionConstant_3'"))
+   End Object
+   Begin Object Name="Material_0" ExportPath="/Script/Engine.Material'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:Material_0'"
+      Begin Object Name="Material_0EditorOnlyData" ExportPath="/Script/Engine.MaterialEditorOnlyData'/Game/Meshes/Materials/MF_WorldSpaceUV.MF_WorldSpaceUV:Material_0.Material_0EditorOnlyData'"
+         EmissiveColor=(Expression="/Script/Engine.MaterialExpressionFunctionOutput'MF_WorldSpaceUV:MaterialExpressionFunctionOutput_0'")
+         ExpressionCollection=(Expressions=("/Script/Engine.MaterialExpressionFunctionOutput'MF_WorldSpaceUV:MaterialExpressionFunctionOutput_0'","/Script/Engine.MaterialExpressionWorldPosition'MF_WorldSpaceUV:MaterialExpressionWorldPosition_1'","/Script/Engine.MaterialExpressionDivide'MF_WorldSpaceUV:MaterialExpressionDivide_1'","/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_1'","/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_4'","/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_2'","/Script/Engine.MaterialExpressionLinearInterpolate'MF_WorldSpaceUV:MaterialExpressionLinearInterpolate_0'","/Script/Engine.MaterialExpressionLinearInterpolate'MF_WorldSpaceUV:MaterialExpressionLinearInterpolate_1'","/Script/Engine.MaterialExpressionVertexNormalWS'MF_WorldSpaceUV:MaterialExpressionVertexNormalWS_0'","/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_5'","/Script/Engine.MaterialExpressionComponentMask'MF_WorldSpaceUV:MaterialExpressionComponentMask_7'","/Script/Engine.MaterialExpressionAbs'MF_WorldSpaceUV:MaterialExpressionAbs_3'","/Script/Engine.MaterialExpressionFunctionInput'MF_WorldSpaceUV:MaterialExpressionFunctionInput_0'","/Script/Engine.MaterialExpressionConstant'MF_WorldSpaceUV:MaterialExpressionConstant_0'","/Script/Engine.MaterialExpressionPower'MF_WorldSpaceUV:MaterialExpressionPower_0'","/Script/Engine.MaterialExpressionConstant'MF_WorldSpaceUV:MaterialExpressionConstant_2'","/Script/Engine.MaterialExpressionSaturate'MF_WorldSpaceUV:MaterialExpressionSaturate_0'","/Script/Engine.MaterialExpressionMultiply'MF_WorldSpaceUV:MaterialExpressionMultiply_0'","/Script/Engine.MaterialExpressionConstant'MF_WorldSpaceUV:MaterialExpressionConstant_3'"))
+      End Object
+      ShadingModel=MSM_Unlit
+      ShadingModels=(ShadingModelField=1)
+      bCanMaskedBeAssumedOpaque=True
+      StateId=835CD1AD4E9528EF9F5988B68A738EAB
+      EditorOnlyData="/Script/Engine.MaterialEditorOnlyData'Material_0EditorOnlyData'"
+      ThumbnailInfo="/Script/UnrealEd.SceneThumbnailInfoWithPrimitive'MF_WorldSpaceUV:SceneThumbnailInfoWithPrimitive_0'"
+      LightingGuid=559DB0CE45C87CE72C5120B8A4566620
+   End Object
+   bExposeToLibrary=True
+   EditorOnlyData="/Script/Engine.MaterialFunctionEditorOnlyData'MF_WorldSpaceUVEditorOnlyData'"
+   StateId=5241668E479F0F7CCF23929E7CFEB3C3
+   CombinedInputTypes=15
+   CombinedOutputTypes=15
+   ThumbnailInfo="/Script/UnrealEd.SceneThumbnailInfoWithPrimitive'SceneThumbnailInfoWithPrimitive_0'"
+End Object

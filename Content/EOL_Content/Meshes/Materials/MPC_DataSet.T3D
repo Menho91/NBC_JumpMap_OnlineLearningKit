@@ -1,0 +1,4 @@
+Begin Object Class=/Script/Engine.MaterialParameterCollection Name="MPC_DataSet" ExportPath="/Script/Engine.MaterialParameterCollection'/Game/Meshes/Materials/MPC_DataSet.MPC_DataSet'"
+   StateId=C1A2C17C4C5F13C3AA75B3841F21AA6C
+   VectorParameters(0)=(DefaultValue=(R=0.208637,G=0.407240,B=0.417885,A=0.000000),ParameterName="Feature Colour",Id=F32225CD4E0BAA508E1F9FAF99147B90)
+End Object
